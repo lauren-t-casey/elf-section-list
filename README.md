@@ -1,0 +1,1 @@
+Fetches an ELF file from an HTTP URL and reports section count and total size. Empty responses return zero counts.
