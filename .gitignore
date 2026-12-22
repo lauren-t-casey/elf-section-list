@@ -1,0 +1,6 @@
+# elf-section-list (lauren-t-casey) local ignores
+.env.local
+.direnv/
+.vscode/
+tmp/
+target/
